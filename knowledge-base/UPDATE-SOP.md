@@ -28,16 +28,11 @@ press-complete/
 ```
 
 ### 3. 更新 Google Sheets
-- 開啟 [新聞稿清單](https://docs.google.com/spreadsheets/d/1E_XELmjuPZ5NEQCwOfMZOD9sRqbsXTwYB98tUJlq2_8)
+- 開啟 新聞稿清單（連結請問秘書處）
 - 新增一行，填寫：日期、標題、連結、新聞露出、議題分類、議題標籤
 
 ### 4. 同步到 GitHub（如有權限）
-```bash
-cd ~/clawd/projects/npo-consulting/knowledge-base/naer
-git add .
-git commit -m "新增 YYYY-MM-DD 新聞稿：標題"
-git push
-```
+請洽秘書處。
 
 ### 5. 通知 AI 助手（可選）
 告訴妃寶：「知識庫新增了一篇新聞稿：[標題]」
